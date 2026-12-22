@@ -33,13 +33,14 @@
 ## 3. 系統架構圖與裝置爆炸圖
 
 ### 系統資料流與網路通訊架構圖
-![系統架構圖](docs/system_architecture.png)
+![系統架構圖](docs/architecture.png)
 
 ### 裝置設備爆炸圖
 ![裝置爆炸圖](docs/exploded_view.png)
 
 ### 實體接線與測試照片
-![實體接線圖](docs/wiring_photo.jpg)
+![實體接線圖](docs/接線圖.jpg)
+
 
 ---
 
